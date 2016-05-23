@@ -1,0 +1,2 @@
+The following is the URL to access the prototype instance of Che that is accessible once the following command runs bin/che.sh run -r:54.236.77.133
+http://ec2-54-236-77-133.compute-1.amazonaws.com:8080/dashboard/#/
