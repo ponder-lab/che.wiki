@@ -9,9 +9,9 @@ The first set of commands on the link are used for installing docker. Remember t
 
 The commands listed for installing docker  are `sudo systemctl enable docker.service` and `sudo systemctl start docker.service`. However, I run docker through the command `sudo service docker start`. Try testing docker by running the following commands:
 
-`docker info`
-`docker images`
-`docker run hello-world`
+1. `docker info`
+1. `docker images`
+1. `docker run hello-world`
 
 If you get the response "Cannot connect to the Docker daemon. Is the docker daemon running on this host?", check to see if docker is running using the following command `sudo service docker status`. If it is running, check to see if the user who has been added to the docker group is the one running the commands or if they logged out and back in since they were added to the group. Once those commands are fully functional, we can move on to the next step.
 
