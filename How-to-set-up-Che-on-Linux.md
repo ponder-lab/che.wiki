@@ -21,7 +21,10 @@ This one is a lot less troublesome. Just follow the commands on the link for ins
 
 ## Installing Che
 
-Follow the steps to install Che on the link and move the Che directory to the `/opt` directory. Find out the externally available ip address of your EC2 vm by pinging the host name outside the vm and run Che through the following command as the user that was added to the docker group: `/opt/eclipse-che-4.2.0/bin/che.sh run -r:$ipaddress` where `$ipaddress` is enter the ip address that you received earlier.
+1. Follow the steps to install Che on the link and move the Che directory to the `/opt` directory.
+1. `sudo chown -R cheuser /opt/eclipse-che-4.2.0`
+1. `sudo chgrp -R cheuser /opt/eclipse-che-4.2.0`
+1. Find out the externally available ip address of your EC2 vm by pinging the host name outside the vm and run Che through the following command as the user that was added to the docker group: `/opt/eclipse-che-4.2.0/bin/che.sh run -r:$ipaddress` where `$ipaddress` is enter the ip address that you received earlier.
 
 
 
