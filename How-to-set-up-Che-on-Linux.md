@@ -29,6 +29,7 @@ This one is a lot less troublesome. Just follow the commands on the link for ins
 1. `export JAVA_HOME=/usr/`
 1. `export PATH=$JAVA_HOME/bin:$PATH`
 1. `source ~/.bashrc`
+1. `sudo update-alternatives --config java` in order to switch to your most recent version of Java
 
 ## Installing Che
 
