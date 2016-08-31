@@ -1,1 +1,1 @@
-Welcome to our wiki! Here, you will find valuable information regarding our project. Please navigate the links to our wiki pages on the left.
+Welcome to our wiki! Here, you will find valuable information regarding our project. Please navigate the links to our wiki pages on the right.
